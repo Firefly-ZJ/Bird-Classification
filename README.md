@@ -17,7 +17,7 @@ The model is a CNN network, adopting the ConvNeXt architecture. Its input should
 
 The latest basic model (Ver 1.5) has **12M params**, and accuracy on test set reaches **62.16% (top1) / 74.87% (top3)**. Training (100 epochs) takes less than 1 day on an A100 GPU.
 
-![Training Log](./Training_log.png)
+![Training Log](./figures/Training_v1-5.png)
 
 ## Usage 如何使用
 
@@ -44,7 +44,7 @@ password：firefly
 
 --------------------------------------------------
 
-![Example](./Example.png)
+![Example](./figures/Example.png)
 
 ## Requirements
 
@@ -75,6 +75,21 @@ We trained the model with 100 epochs, and batch size is 512. Training process ta
 We trained a larger model (3+6+12+3 blocks, 33M params) with the same architecture. The accuracy increases to 65.11% (top1) / 77.08% (top3). We have also slightly improved the GUI.
 
 We trained the model with 100 epochs, and batch size is 256. Training process takes less than 1 days (about 18 hours) on an A100 80G GPU.
+
+### Fixing (2026/12)
+
+We revised some Chinese species names in the dataset, including: 
+
+| 拉丁名 | 旧记录中文名 | 修正的中文名 |
+| --- | --- | --- |
+| *Jynx torquilla* | 蚁? | 蚁**䴕** |
+| *Podiceps cristatus* | 凤头?? | 凤头**䴙䴘** |
+| *Podiceps nigricollis* | 黑颈?? | 黑颈**䴙䴘** |
+| *Saxicola ferreus* | 灰林? | 灰林**䳭** |
+| *Saxicola stejnegeri* | 东亚石? | 东亚石**䳭** |
+| *Sitta europaea* | 普通? | 普通**䴓** |
+| *Sitta villosa* | 黑头? | 黑头**䴓** |
+| *Tachybaptus ruficollis* | 小?? | 小**䴙䴘** |
 
 ## License
 

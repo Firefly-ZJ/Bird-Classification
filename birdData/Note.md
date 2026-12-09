@@ -224,7 +224,7 @@ And to balance the data, we randomly selected about 1,200 photos for species wit
 |*Ictinaetus malaiensis*|林雕|
 |*Ithaginis cruentus*|血雉|
 |*Ixos mcclellandii*|绿翅短脚鹎|
-|*Jynx torquilla*|蚁?|
+|*Jynx torquilla*|蚁䴕|
 |*Lalage melaschistos*|暗灰鹃鵙|
 |*Lanius bucephalus*|牛头伯劳|
 |*Lanius cristatus*|红尾伯劳|
@@ -309,8 +309,8 @@ And to balance the data, we randomly selected about 1,200 photos for species wit
 |*Platalea minor*|黑脸琵鹭|
 |*Pluvialis fulva*|金鸻|
 |*Pluvialis squatarola*|灰斑鸻|
-|*Podiceps cristatus*|凤头??|
-|*Podiceps nigricollis*|黑颈??|
+|*Podiceps cristatus*|凤头䴙䴘|
+|*Podiceps nigricollis*|黑颈䴙䴘|
 |*Poecile montanus*|褐头山雀|
 |*Poecile palustris*|沼泽山雀|
 |*Pomatorhinus ruficollis*|棕颈钩嘴鹛|
@@ -343,12 +343,12 @@ And to balance the data, we randomly selected about 1,200 photos for species wit
 |*Rostratula benghalensis*|彩鹬|
 |*Rubigula flaviventris*|黑冠黄鹎|
 |*Saundersilarus saundersi*|黑嘴鸥|
-|*Saxicola ferreus*|灰林?|
-|*Saxicola stejnegeri*|东亚石?|
+|*Saxicola ferreus*|灰林䳭|
+|*Saxicola stejnegeri*|东亚石䳭|
 |*Schoeniparus dubius*|褐胁雀鹛|
 |*Sibirionetta formosa*|花脸鸭|
-|*Sitta europaea*|普通?|
-|*Sitta villosa*|黑头?|
+|*Sitta europaea*|普通䴓|
+|*Sitta villosa*|黑头䴓|
 |*Spatula clypeata*|琵嘴鸭|
 |*Spatula querquedula*|白眉鸭|
 |*Spilopelia chinensis*|珠颈斑鸠|
@@ -366,7 +366,7 @@ And to balance the data, we randomly selected about 1,200 photos for species wit
 |*Sturnia sinensis*|灰背椋鸟|
 |*Suthora alphonsiana*|灰喉鸦雀|
 |*Suthora webbiana*|棕头鸦雀|
-|*Tachybaptus ruficollis*|小??|
+|*Tachybaptus ruficollis*|小䴙䴘|
 |*Tadorna ferruginea*|赤麻鸭|
 |*Tadorna tadorna*|翘鼻麻鸭|
 |*Tarsiger cyanurus*|红胁蓝尾鸲|
